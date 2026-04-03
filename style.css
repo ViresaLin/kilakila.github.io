@@ -1,0 +1,59 @@
+/* 基本設定 */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Noto Sans TC', sans-serif;
+    color: #4a4a4a;
+    scroll-behavior: smooth;
+}
+
+/* 夢幻漸層文字 */
+.macaron-text {
+    background: linear-gradient(90deg, #ff9a9e, #a18cd1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* 霧面玻璃與邊框 */
+.glass-module {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    border: 2px solid #fbcfe8;
+    box-shadow: 0 10px 25px rgba(251, 207, 232, 0.3);
+}
+
+/* Now Playing框 */
+.music-player {
+    /* border-left: 5px solid #c084fc; */
+}
+
+/* 角色卡片懸浮效果 */
+.char-card:hover {
+    transform: translateY(-8px);
+    border-color: #f472b6;
+}
+
+/* Tab 狀態 */
+.tab-active {
+    border-bottom: 3px solid #f472b6;
+    color: #f472b6;
+    font-weight: bold;
+}
+
+/* 內容區塊顯示切換 */
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+/* 旋轉動畫 */
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+    animation: spin-slow 8s linear infinite;
+}
